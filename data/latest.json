@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T10:08:57.879Z",
+  "allowedSourcesOnly": true,
+  "windowStart": "2026-11-23T10:08:57.879Z",
+  "sources": [
+    {
+      "id": "Pplware",
+      "url": "https://pplware.sapo.pt/",
+      "status": "extracao_incompleta",
+      "method": "chromium",
+      "linksFound": 0,
+      "articlesChecked": 0,
+      "articlesVerified": 0,
+      "errors": [
+        "A página abriu, mas nenhum resultado editorial foi extraído; não se presume ausência de notícias."
+      ]
+    },
+    {
+      "id": "Google 1",
+      "url": "https://www.google.pt/search?q=launch%2Bversion%2Bnew%2Bfeatures%2Bintegrated%2Bleading%2Bincluding%2Bable%2Bcertified%2Bspeed%2Befficiency&tbs=qdr%3Aw",
+      "status": "bloqueada",
+      "method": "chromium",
+      "linksFound": 0,
+      "articlesChecked": 0,
+      "articlesVerified": 0,
+      "errors": [
+        "bloqueada"
+      ]
+    },
+    {
+      "id": "Google 2",
+      "url": "https://www.google.pt/search?q=been%2Bworking%2Bnew%2Bsystem%2Bprevented%2Banonymous%2Ballow%2Bsolution%2Bbenefits%2Badded&tbs=qdr%3Aw",
+      "status": "bloqueada",
+      "method": "chromium",
+      "linksFound": 0,
+      "articlesChecked": 0,
+      "articlesVerified": 0,
+      "errors": [
+        "bloqueada"
+      ]
+    },
+    {
+      "id": "Google 3",
+      "url": "https://www.google.com/search?q=most%2Bprofitable%2Bcompanies%2Bby%2Bmargin&tbs=qdr%3Aw",
+      "status": "bloqueada",
+      "method": "chromium",
+      "linksFound": 0,
+      "articlesChecked": 0,
+      "articlesVerified": 0,
+      "errors": [
+        "bloqueada"
+      ]
+    },
+    {
+      "id": "Google 4",
+      "url": "https://www.google.com/search?q=company+insiders+own+earnings+revenue+growth+second+largest+shareholder+insiders+heavily+invested&tbs=qdr%3Aw",
+      "status": "bloqueada",
+      "method": "chromium",
+      "linksFound": 0,
+      "articlesChecked": 0,
+      "articlesVerified": 0,
+      "errors": [
+        "bloqueada"
+      ]
+    },
+    {
+      "id": "Google 5",
+      "url": "https://www.google.com/search?q=agreement+greater+china+license+agreement+million&tbs=qdr%3Aw",
+      "status": "bloqueada",
+      "method": "chromium",
+      "linksFound": 0,
+      "articlesChecked": 0,
+      "articlesVerified": 0,
+      "errors": [
+        "bloqueada"
+      ]
+    }
+  ],
+  "articles": [],
+  "notes": [
+    "Nenhuma empresa entra neste relatório sem menção editorial encontrada numa das seis páginas de origem.",
+    "Menções não determinam sentimento ou benefício; não são recomendações financeiras.",
+    "Bloqueios do Google e datas incertas são reportados, nunca contornados ou inventados."
+  ]
+}
