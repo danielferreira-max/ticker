@@ -1,0 +1,45 @@
+# GitHub Actions executa Chromium sem precisar de OpenAI/Gemini/Claude.
+name: Consultar seis fontes - Browser
+on:
+  workflow_dispatch:
+  schedule:
+    # 08:05 UTC diariamente. O agendamento pode sofrer atrasos no GitHub.
+    - cron: '5 8 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: ticker-browser
+  cancel-in-progress: false
+jobs:
+  consultar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar bibliotecas e Chromium
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Abrir as seis fontes no Chromium
+        run: npm run consultar
+      - name: Guardar relatório como artefacto
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ticker-browser-resultado
+          path: data/latest.json
+          if-no-files-found: warn
+      - name: Publicar relatório para leitura pelo Apps Script
+        if: always()
+        run: |
+          test -f data/latest.json || exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizar auditoria das seis fontes"
+            git push
+          fi
