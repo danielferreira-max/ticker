@@ -1,0 +1,14 @@
+{
+  "name": "ticker-browser-seis-fontes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Auditoria das cinco pesquisas Google autorizadas e homepage Pplware",
+  "type": "module",
+  "scripts": {
+    "consultar": "node scraper.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0"
+  },
+  "engines": { "node": ">=20" }
+}
